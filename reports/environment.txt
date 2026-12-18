@@ -1,0 +1,23 @@
+OS: Linux x86_64
+GPU: NVIDIA A100 80GB PCIe
+Model: CUT3R 512 DPT, FP32, eager inference, signed PyTorch RoPE
+CUT3R: 8bc15dc92a6d7fd92920b4ec81540d3dec7d3ecf
+cut3r_512_dpt_4_64.pth SHA-256: 45f7e98a0a64dbeb54901ae2b878cd8cd125f20a4497316483f0bd6f109f8103
+Python: 3.12
+torch: 2.9.1+cu128
+torchvision: 0.24.1+cu128
+transformers: 5.19.0
+accelerate: 1.15.0
+numpy: 2.5.2
+scipy: 1.18.0
+OpenCV: 5.0.0.93
+pillow: 12.3.0
+einops: 0.8.2
+roma: 1.8.1
+omegaconf: 2.3.0
+antlr4-python3-runtime: 4.9.3
+OMP_NUM_THREADS: 2
+OPENBLAS_NUM_THREADS: 1
+MKL_NUM_THREADS: 1
+cv2.setNumThreads: 1
+Optional CPU bridge check: cvg/LightGlue 5a650c444718caffc2669dc0094cde908f42dd73, kornia 0.8.1
