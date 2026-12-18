@@ -1,0 +1,12 @@
+-r requirements.txt
+opencv-python-headless>=4.8
+pillow>=10
+torch>=2.4
+torchvision>=0.19
+einops>=0.7
+roma>=1.5
+omegaconf==2.3.0
+accelerate>=1.0
+transformers>=4.45
+huggingface-hub>=0.25
+matplotlib>=3.7
