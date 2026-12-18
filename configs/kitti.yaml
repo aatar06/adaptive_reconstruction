@@ -1,0 +1,18 @@
+# Paths are relative to the repository root.
+scenes: ["00", "01", "02", "03", "05", "06", "07", "08", "09", "10"]
+frames: 200
+budget: 60
+holt: {alpha: 0.5, beta: 0.2, phi: 0.85}
+ridge_penalty: 0.1
+horizons_ms: [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000]
+replay: examples/kitti
+output: results/kitti
+
+# Used only with --rgb. KITTI_ROOT overrides the dataset path.
+rgb:
+  root: data/kitti
+  cut3r: vendor/CUT3R
+  checkpoint: weights/cut3r_512_dpt_4_64.pth
+  device: cuda
+  radius: 0.3
+  seed: 17
